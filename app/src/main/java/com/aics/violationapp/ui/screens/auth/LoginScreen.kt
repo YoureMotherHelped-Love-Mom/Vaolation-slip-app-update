@@ -89,24 +89,36 @@ fun LoginScreen(
             )
     ) {
         // Settings button
-        IconButton(
-            onClick = { 
-                try {
-                    navController.navigate(Screen.Settings01.route)
-                } catch (e: Exception) {
-                    // Handle navigation error gracefully
-                    e.printStackTrace()
-                }
-            },
+        Card(
             modifier = Modifier
                 .align(Alignment.TopEnd)
-                .padding(16.dp)
+                .padding(16.dp),
+            colors = CardDefaults.cardColors(
+                containerColor = Color.White.copy(alpha = 0.9f)
+            ),
+            shape = RoundedCornerShape(12.dp),
+            elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
         ) {
-            Icon(
-                imageVector = Icons.Default.Settings,
-                contentDescription = "Settings",
-                tint = Color.Black
-            )
+            IconButton(
+                onClick = { 
+                    println("Settings button clicked!")
+                    try {
+                        navController.navigate(Screen.Settings01.route)
+                        println("Navigation to Settings01 successful")
+                    } catch (e: Exception) {
+                        println("Navigation error: ${e.message}")
+                        e.printStackTrace()
+                    }
+                },
+                modifier = Modifier.size(48.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Default.Settings,
+                    contentDescription = "Settings",
+                    tint = PrimaryBlue,
+                    modifier = Modifier.size(24.dp)
+                )
+            }
         }
 
         Column(

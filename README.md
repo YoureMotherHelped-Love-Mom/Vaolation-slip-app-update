@@ -10,7 +10,7 @@ A comprehensive mobile application for managing student disciplinary records in 
 ## 🌟 Features
 
 ### 📱 Android App
-- **User Authentication** - Secure login for guards, teachers, and administrators
+- **User Authentication** - Secure login for guards, teachers, and administrators, AT MGE KUPAL
 - **Student Search** - Quick student lookup with violation history
 - **Violation Recording** - Log multiple violation types with automatic penalty calculation
 - **Offense Tracking** - Progressive penalty system (1st → 2nd → 3rd offense per violation type)
