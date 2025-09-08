@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "01VIOLATION APP LIST"
+rootProject.name = "Student Violation Manager"
 include(":app")
  
