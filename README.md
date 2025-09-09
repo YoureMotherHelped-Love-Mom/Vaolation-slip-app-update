@@ -12,7 +12,7 @@ A **high-performance**, comprehensive mobile application for managing student di
 ![Offline](https://img.shields.io/badge/Offline-Ready-blue?style=for-the-badge)
 ![Cache](https://img.shields.io/badge/Cache-Intelligent-orange?style=for-the-badge)
 
-## ⚡ Performance Highlights
+## ⚡ Performance Highlights 
 
 - **🚀 3-5x Faster Response Times** - Intelligent caching reduces loading from seconds to milliseconds
 - **📱 Complete Offline Support** - Continue working without internet, automatic sync when reconnected  
